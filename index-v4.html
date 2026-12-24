@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virtual Room with A-Frame - Modern Minimalist</title>
+  <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene background="color: #F4F2EE">
+    <!-- Floor: Light Travertine Stone -->
+    <a-box position="0 -0.05 -2" width="5" height="0.1" depth="4" color="#D6D1C7"></a-box>
+    <!-- Back Wall: Warm Charcoal Accent Wall -->
+    <a-box position="0 1.5 -4" width="5" height="3" depth="0.1" color="#3B3D40"></a-box>
+    <!-- Left Wall: Soft Greige -->
+    <a-box position="-2.5 1.5 -2" width="0.1" height="3" depth="4" color="#E8E4DC"></a-box>
+    <!-- Right Wall: Soft Greige -->
+    <a-box position="2.5 1.5 -2" width="0.1" height="3" depth="4" color="#E8E4DC"></a-box>
+    <!-- Chair: Mustard Ochre with Matte Black legs, right-front corner angled inward -->
+    <a-entity id="chair" position="1.3 0 -1.6" rotation="0 -35 0">
+      <a-box position="0 0.5 0" width="1" height="0.1" depth="1" color="#D49A3A"></a-box>
+      <a-box position="0 1 -0.45" width="1" height="1" depth="0.1" color="#D49A3A"></a-box>
+      <a-box position="-0.4 0.25 -0.4" width="0.1" height="0.5" depth="0.1" color="#1E1E1E"></a-box>
+      <a-box position="0.4 0.25 -0.4" width="0.1" height="0.5" depth="0.1" color="#1E1E1E"></a-box>
+      <a-box position="-0.4 0.25 0.4" width="0.1" height="0.5" depth="0.1" color="#1E1E1E"></a-box>
+      <a-box position="0.4 0.25 0.4" width="0.1" height="0.5" depth="0.1" color="#1E1E1E"></a-box>
+    </a-entity>
+    <a-camera position="0 1.6 0" look-controls wasd-controls="acceleration: 18"></a-camera>
+  </a-scene>
+</body>
+</html>
